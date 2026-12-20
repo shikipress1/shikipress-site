@@ -20,6 +20,13 @@
   <p>Get a fresh coloring puzzle in your inbox each day. Free to start.</p>
   <a class="btn" href="/#signup">Sign up free</a> &nbsp; <a class="btn" href="/">Go to the home page</a></div>
 </div>
+<script>
+// Puzzle codes are upper case; send /a/td8-67q (typed by hand) to /a/TD8-67Q/.
+(function () {
+  var m = location.pathname.match(/^\/a\/([A-Za-z0-9]{3}-[A-Za-z0-9]{3})\/?$/);
+  if (m && m[1] !== m[1].toUpperCase()) location.replace('/a/' + m[1].toUpperCase() + '/');
+})();
+</script>
 </div>
 <footer><div class="wrap cols">
   <div><strong>Shiki Press</strong><br>Color the page. Solve the puzzle.<br>A new coloring puzzle every morning.</div>
