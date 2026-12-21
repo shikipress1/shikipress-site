@@ -2,7 +2,7 @@
 // Ghost emails a confirmation link; clicking it makes the reader a free member.
 // Change GHOST here (and the plan links in index.html) if the Ghost address changes.
 (function () {
-  var GHOST = "https://shiki-press.ghost.io";
+  var GHOST = "https://club.shikipress.com";
   var form = document.getElementById("signup-form");
   var msg = document.getElementById("signup-msg");
   if (!form) return;
