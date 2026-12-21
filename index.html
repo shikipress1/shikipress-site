@@ -27,11 +27,11 @@
   <div>
    <h1>Color the page.<br><em>Solve the puzzle.</em></h1>
    <p class="lead">Every morning, a brand-new number puzzle lands in your inbox, sitting on a coloring-book page made to be colored in. Solve it, color it, or both. The answer arrives the next day as a short video.</p>
-   <form class="signup" onsubmit="return false">
-    <input type="email" placeholder="Sign-ups open soon" aria-label="Email address" disabled>
-    <button class="btn" type="button" disabled>Opening soon</button>
+   <form class="signup" id="signup-form" novalidate>
+    <input type="email" name="email" placeholder="you@example.com" aria-label="Email address" autocomplete="email" required>
+    <button class="btn" type="submit">Start free</button>
    </form>
-   <p class="fine">Want a heads-up when it opens? Email <a href="mailto:hello@shikipress.com?subject=Tell%20me%20when%20Shiki%20Press%20opens">hello@shikipress.com</a>.</p>
+   <p class="fine" id="signup-msg" role="status">Free: one puzzle a day, no card needed. Want the full coloring pages? <a href="#plans">See plans</a>.</p>
   </div>
   <div class="stack">
    <img src="/img/sample-1.jpg" alt="Shikidoku puzzle on a colored daisy page">
@@ -98,15 +98,21 @@
 
 <section id="plans">
  <h2>Plans</h2>
- <p class="sub">Prices will be posted at launch.</p>
+ <p class="sub">Start free. Upgrade any time, cancel any time. Yearly plans get about two months free.</p>
  <div class="tiers">
   <div class="tier"><h3>Free</h3><div class="price">$0</div>
-   <ul><li>One puzzle a day</li><li>Plain printable page</li><li>Free answer pages and videos</li></ul></div>
-  <div class="tier"><h3>One puzzle</h3><div class="price">Shikidoku or Shikisumoku</div>
-   <ul><li>Full coloring page every day</li><li>All four levels</li><li>Sunday twin puzzle</li></ul></div>
-  <div class="tier hot"><h3>Both puzzles</h3><div class="price">Best value</div>
-   <ul><li>Shikidoku and Shikisumoku</li><li>Full coloring pages, all levels</li><li>Sunday twins for both</li></ul></div>
+   <ul><li>One puzzle a day</li><li>Plain printable page</li><li>Free answer pages and videos</li></ul>
+   <a class="btn tier-btn" href="#signup">Start free</a></div>
+  <div class="tier"><h3>One puzzle</h3><div class="price">$3.99 a month<span class="yr">or $39 a year</span></div>
+   <p class="pick">Shikidoku or Shikisumoku</p>
+   <ul><li>Full coloring page every day</li><li>All four levels</li><li>Sunday twin puzzle</li></ul>
+   <a class="btn tier-btn" data-portal="signup" href="https://shiki-press.ghost.io/#/portal/signup">Choose a puzzle</a></div>
+  <div class="tier hot"><h3>Both puzzles</h3><div class="price">$5.99 a month<span class="yr">or $59 a year</span></div>
+   <p class="pick">Best value</p>
+   <ul><li>Shikidoku and Shikisumoku</li><li>Full coloring pages, all levels</li><li>Sunday twins for both</li></ul>
+   <a class="btn tier-btn" data-portal="signup" href="https://shiki-press.ghost.io/#/portal/signup">Get both</a></div>
  </div>
+ <p class="fine center">Already a member? <a data-portal="signin" href="https://shiki-press.ghost.io/#/portal/signin">Sign in</a> to manage your plan. Payments are handled securely by Stripe.</p>
 </section>
 </div>
 <footer><div class="wrap cols">
@@ -116,4 +122,5 @@
   &copy; 2026 Shiki Press. All rights reserved.<br>
   <span class="fine-print">Puzzles, artwork and videos are &copy; Shiki Press. Print pages for personal use; please don't resell or repost them.</span></div>
 </div></footer>
+<script src="/js/signup.js" defer></script>
 </body></html>
