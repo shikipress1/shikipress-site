@@ -95,7 +95,7 @@ footer .cols{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}
 .btn:disabled{cursor:default;opacity:.75}
 .tier{display:flex;flex-direction:column}
 .tier ul{flex:1;margin-bottom:18px}
-.tier .yr{display:block;font-size:.9rem;font-weight:600;color:var(--soft)}
+.tier .per-year{display:block;font-size:.9rem;font-weight:600;color:var(--soft)}
 .tier .pick{margin:0 0 10px;font-weight:700}
 .tier-btn{text-align:center;text-decoration:none}
 .center{text-align:center;margin-top:18px}
