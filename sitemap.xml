@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://shikipress.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://shikipress.com/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
+  <url><loc>https://shikipress.com/art/</loc><changefreq>daily</changefreq><priority>0.8</priority></url>
   <url><loc>https://shikipress.com/privacy.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://shikipress.com/terms.html</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
+  <url><loc>https://shikipress.com/art/palm-beach-coloring-page/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://shikipress.com/art/celtic-braid-coloring-page/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://shikipress.com/art/corner-mandala-coloring-page/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://shikipress.com/art/stained-glass-tulips-coloring-page/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://shikipress.com/art/reef-wall-coloring-page/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://shikipress.com/art/southwest-diamonds-coloring-page/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://shikipress.com/art/poinsettia-coloring-page/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://shikipress.com/art/holly-coloring-page/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://shikipress.com/art/amaryllis-coloring-page/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
 </urlset>
