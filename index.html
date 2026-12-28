@@ -1,8 +1,15 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Shiki Press | Color the page. Solve the puzzle.</title>
-<meta name="description" content="Daily coloring puzzles: a Sudoku-style puzzle on a fresh coloring page every morning.">
+<title>Sudoku Coloring Pages, New Every Morning | Shiki Press</title>
+<meta name="description" content="Printable coloring pages for adults with a Sudoku or Sumoku puzzle inside. Get a new puzzle by email every morning, from Easy to Expert. Start free.">
+<meta property="og:site_name" content="Shiki Press"><meta property="og:type" content="website">
+<meta property="og:title" content="Sudoku Coloring Pages, New Every Morning | Shiki Press"><meta property="og:description" content="Printable coloring pages for adults with a Sudoku or Sumoku puzzle inside. Get a new puzzle by email every morning, from Easy to Expert. Start free.">
+<meta property="og:image" content="https://shikipress.com/img/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Shiki Press: a number puzzle on a coloring page of daisies">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://shikipress.com/"><meta property="og:url" content="https://shikipress.com/">
+<link rel="icon" href="/img/icon-48.png" sizes="48x48" type="image/png"><link rel="icon" href="/img/icon-192.png" sizes="192x192" type="image/png"><link rel="apple-touch-icon" href="/img/icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@700&text=%E8%89%B2%E5%9B%9B%E5%AD%A3&display=swap" rel="stylesheet">
@@ -20,18 +27,18 @@
 <g transform="rotate(-6 228 28)"><rect x="208" y="8" width="40" height="40" rx="7" fill="#d7263d"/><rect x="211.5" y="11.5" width="33" height="33" rx="5" fill="none" stroke="#fff" stroke-width="1.6"/>
 <text x="228" y="38" text-anchor="middle" font-family="'Noto Serif JP', serif" font-weight="700" font-size="25" fill="#fff">色</text></g>
 </svg></a>
-  <nav><a href="/#puzzles">Puzzles</a><a href="/#levels">Levels</a><a href="/#plans">Plans</a><a href="/#signup">Sign up</a></nav>
+  <nav><a href="/#puzzles">Puzzles</a><a href="/#levels">Levels</a><a href="/art/">Art</a><a href="/#plans">Plans</a><a href="/#signup">Sign up</a></nav>
 </header>
 <section class="hero" id="signup">
  <div class="hero-grid">
   <div>
    <h1>Color the page.<br><em>Solve the puzzle.</em></h1>
    <p class="lead">Every morning, a brand-new number puzzle lands in your inbox, sitting on a coloring-book page made to be colored in. Solve it, color it, or both. The answer arrives the next day as a short video.</p>
-   <form class="signup" onsubmit="return false">
-    <input type="email" placeholder="Sign-ups open soon" aria-label="Email address" disabled>
-    <button class="btn" type="button" disabled>Opening soon</button>
+   <form class="signup" id="signup-form" novalidate>
+    <input type="email" name="email" placeholder="you@example.com" aria-label="Email address" autocomplete="email" required>
+    <button class="btn" type="submit">Start free</button>
    </form>
-   <p class="fine">Want a heads-up when it opens? Email <a href="mailto:hello@shikipress.com?subject=Tell%20me%20when%20Shiki%20Press%20opens">hello@shikipress.com</a>.</p>
+   <p class="fine" id="signup-msg" role="status">Free: one puzzle a day, no card needed. Want the full coloring pages? <a href="#plans">See plans</a>.</p>
   </div>
   <div class="stack">
    <img src="/img/sample-1.jpg" alt="Shikidoku puzzle on a colored daisy page">
@@ -67,7 +74,7 @@
  <p class="sub">Pick one or get both.</p>
  <div class="cards">
   <div class="card c4"><h3>Shikidoku</h3><p>The classic number-place puzzle. Fill the grid so every row, column and 3&times;3 box holds 1 to 9 once.</p></div>
-  <div class="card c5"><h3>Shikisumoku</h3><p>A cage-sum puzzle. Every row and column holds 1 to 9, and the digits in each dashed cage add up to its little number. No boxes, no guessing.</p></div>
+  <div class="card c5"><h3>Shikisumoku</h3><p>A Sumoku (cage-sum) puzzle. Every row and column holds 1 to 9, and the digits in each dashed cage add up to its little number. No boxes, no guessing.</p></div>
   <div class="card c2"><h3>Sunday special</h3><p>Two grids that overlap at one corner. The shared cells have to work for both puzzles at once.</p></div>
  </div>
 </section>
@@ -83,37 +90,51 @@
  </div>
 </section>
 
-<section>
- <h2>New art all year</h2>
- <p class="sub">Seasonal flowers, Southwest geometric patterns and more, with holiday designs in the days before each holiday.</p>
- <div class="gallery">
-  <img src="/img/art-rose-31.jpg" alt="Roses coloring design">
-  <img src="/img/art-southwest-12.jpg" alt="Southwest geometric coloring design">
-  <img src="/img/art-tulip-41.jpg" alt="Tulips coloring design">
-  <img src="/img/art-southwest-16.jpg" alt="Southwest geometric coloring design">
-  <img src="/img/art-amaryllis-111.jpg" alt="Amaryllis coloring design">
-  <img src="/img/art-snowdrop-71.jpg" alt="Snowdrops coloring design">
+<!-- FEATURED START -->
+<section id="art">
+ <h2 id="featured-title" data-day="2026-12-28">Today&rsquo;s Featured Art</h2>
+ <div class="featured">
+  <a href="/art/stained-glass-tulips-coloring-page/"><img src="/art/img/stainedglass-6.webp" width="900" height="1165" alt="Stained Glass Tulips coloring page, colored in"></a>
+  <div>
+   <h3>Stained Glass Tulips</h3>
+   <p>Tulips in front of a window, so you get two favorites on one page.</p>
+   <p class="art-tip"><strong>Coloring tip:</strong> Use strong color on the tulips and keep the glass behind them pale.</p>
+   <a class="btn" href="#plans">Get pages like this</a>
+  </div>
  </div>
+ <h3 class="art-more">More recent art</h3>
+ <div class="art-row"><a class="art-card" href="/art/reef-wall-coloring-page/"><img src="/art/img/reef-3-small.webp" width="360" height="466" loading="lazy" alt="Reef Wall coloring page, colored in"><strong>Reef Wall</strong></a><a class="art-card" href="/art/southwest-diamonds-coloring-page/"><img src="/art/img/southwest-15-small.webp" width="360" height="466" loading="lazy" alt="Southwest Diamonds coloring page, colored in"><strong>Southwest Diamonds</strong></a><a class="art-card" href="/art/poinsettia-coloring-page/"><img src="/art/img/poinsettia-21-small.webp" width="360" height="466" loading="lazy" alt="Poinsettia coloring page, colored in"><strong>Poinsettia</strong></a><a class="art-card" href="/art/holly-coloring-page/"><img src="/art/img/holly-101-small.webp" width="360" height="466" loading="lazy" alt="Holly coloring page, colored in"><strong>Holly</strong></a><a class="art-card" href="/art/amaryllis-coloring-page/"><img src="/art/img/amaryllis-111-small.webp" width="360" height="466" loading="lazy" alt="Amaryllis coloring page, colored in"><strong>Amaryllis</strong></a></div>
+ <p class="center"><a href="/art/">See the whole art gallery</a></p>
 </section>
+<script>(function(){var t=document.getElementById('featured-title');try{if(new Date().toLocaleDateString('en-CA',{timeZone:'America/New_York'})!==t.dataset.day)t.textContent='Featured Art'}catch(x){}})()</script>
+<!-- FEATURED END -->
 
 <section id="plans">
  <h2>Plans</h2>
- <p class="sub">Prices will be posted at launch.</p>
+ <p class="sub">Start free. Upgrade any time, cancel any time. Yearly plans get about two months free.</p>
  <div class="tiers">
   <div class="tier"><h3>Free</h3><div class="price">$0</div>
-   <ul><li>One puzzle a day</li><li>Plain printable page</li><li>Free answer pages and videos</li></ul></div>
-  <div class="tier"><h3>One puzzle</h3><div class="price">Shikidoku or Shikisumoku</div>
-   <ul><li>Full coloring page every day</li><li>All four levels</li><li>Sunday twin puzzle</li></ul></div>
-  <div class="tier hot"><h3>Both puzzles</h3><div class="price">Best value</div>
-   <ul><li>Shikidoku and Shikisumoku</li><li>Full coloring pages, all levels</li><li>Sunday twins for both</li></ul></div>
+   <ul><li>One puzzle a day</li><li>Plain printable page</li><li>Free answer pages and videos</li></ul>
+   <a class="btn tier-btn" href="#signup">Start free</a></div>
+  <div class="tier"><h3>One puzzle</h3><div class="price">$3.99 a month<span class="per-year">or $39 a year</span></div>
+   <p class="pick">Shikidoku or Shikisumoku</p>
+   <ul><li>Full coloring page every day</li><li>All four levels</li><li>Sunday twin puzzle</li></ul>
+   <a class="btn tier-btn" data-portal="signup" href="https://club.shikipress.com/#/portal/signup">Choose a puzzle</a></div>
+  <div class="tier hot"><h3>Both puzzles</h3><div class="price">$5.99 a month<span class="per-year">or $59 a year</span></div>
+   <p class="pick">Best value</p>
+   <ul><li>Shikidoku and Shikisumoku</li><li>Full coloring pages, all levels</li><li>Sunday twins for both</li></ul>
+   <a class="btn tier-btn" data-portal="signup" href="https://club.shikipress.com/#/portal/signup">Get both</a></div>
  </div>
+ <p class="fine center">Already a member? <a data-portal="signin" href="https://club.shikipress.com/#/portal/signin">Sign in</a> to manage your plan. Payments are handled securely by Stripe.</p>
 </section>
 </div>
 <footer><div class="wrap cols">
   <div><strong>Shiki Press</strong><br>Color the page. Solve the puzzle.<br>A new coloring puzzle every morning.</div>
   <div><a href="/privacy.html">Privacy</a> · <a href="/terms.html">Terms</a><br>
   <a href="https://www.youtube.com/@ShikiPress">YouTube</a> · <a href="mailto:hello@shikipress.com">hello@shikipress.com</a><br>
-  &copy; 2026 Shiki Press. All rights reserved.<br>
+  &copy; <span class="yr">2026</span> Shiki Press. All rights reserved.<br>
+  <script>document.querySelectorAll('.yr').forEach(e=>e.textContent=new Date().getFullYear())</script>
   <span class="fine-print">Puzzles, artwork and videos are &copy; Shiki Press. Print pages for personal use; please don't resell or repost them.</span></div>
 </div></footer>
+<script src="/js/signup.js" defer></script>
 </body></html>
