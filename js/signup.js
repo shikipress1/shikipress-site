@@ -6,6 +6,9 @@
   var form = document.getElementById("signup-form");
   var msg = document.getElementById("signup-msg");
   if (!form) return;
+  // Printed QR codes end in ?from=shop, so Ghost can show where a member came from. Only known places count.
+  var from = new URLSearchParams(location.search).get("from");
+  var labels = ["website"].concat(["shop"].indexOf(from) >= 0 ? [from] : []);
   function say(text, cls) { msg.textContent = text; msg.className = "fine " + (cls || ""); }
   form.addEventListener("submit", function (e) {
     e.preventDefault();
@@ -20,7 +23,7 @@
         return fetch(api + "send-magic-link/", {
           method: "POST",
           headers: { "Content-Type": "application/json", "app-pragma": "no-cache", "x-ghost-version": "5.47" },
-          body: JSON.stringify({ email: email, emailType: "signup", labels: ["website"], integrityToken: token })
+          body: JSON.stringify({ email: email, emailType: "signup", labels: labels, integrityToken: token })
         });
       })
       .then(function (r) {
